@@ -1,10 +1,14 @@
 # Sprout Hollow — a gardening game
 
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Sanderbondd/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Sanderbondd/best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
 A year in the garden: twelve days, four seasons, one harvest festival. Sow seeds
 in eighteen beds, keep the soil wet with your watering can, squash the aphids,
 pick what ripens, and sell the harvest to reach **600 coins before winter ends**.
 
-An entry for make.fun's "Make the best gardening game" bounty.
+An entry for [make.fun's "Make the best gardening game" bounty](https://make.fun/bounty/best-gardening-game-20261201-2200).
 
 ## How to play
 
